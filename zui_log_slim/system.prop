@@ -1,0 +1,12 @@
+# Lenovo aplog master switch: anything other than "true" prevents
+# aplog.sh from starting the kernellog / mainlog / eventslog services.
+persist.log.tag.aplog.aplogsetting=false
+
+# Belt-and-braces: stop each property-gated log service from starting.
+persist.log.tag.aplog.mainlog=false
+persist.log.tag.aplog.kernellog=false
+persist.log.tag.aplog.eventslog=false
+persist.log.tag.aplog.radiolog=false
+
+# Keep aplog from configuring extra log rotation.
+persist.log.tag.aplogfiles=0

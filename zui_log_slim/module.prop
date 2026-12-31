@@ -1,0 +1,6 @@
+id=zui_log_slim
+name=ZUI Log Slim (TB371FC)
+version=v1.1
+versionCode=110
+author=DSH
+description=Disables Lenovo aplog/eventlog disk logging and Qualcomm cnss_diag WiFi log writes on ZUI 15 (TB371FC). Cuts background writes that starve f2fs garbage collection, which caused USB transfer speed to collapse. v1.1: replacement scripts now idle instead of exiting, so init no longer restarts them every 5s. Logging is fully reversible via uninstall.sh.
